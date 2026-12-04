@@ -1,0 +1,89 @@
+/* Voice Studio: it wears the Transcribe section's clothes (tx.css) in rose and violet, plus what is its own: voices, the reading script, the result. */
+.tr.vs, .tr-sheet.vs-sheet { --g1: #FB7185; --g2: #A855F7; --g-btn: linear-gradient(135deg, #D6336C, #7C3AED); }
+.tr.vs .tr-tile.text .tr-tile-ic { background: linear-gradient(145deg, #FF8FA3, #E0457B); }
+.tr.vs .tr-tile.voice .tr-tile-ic { background: linear-gradient(145deg, #C084FC, #7C3AED); }
+.tr.vs .tr-tile.video .tr-tile-ic { background: linear-gradient(145deg, #FFB067, #F0546B); }
+.vs-sheet .tr-opt.on .tr-opt-ic, .vs-sheet .tr-opt.on .tr-opt-ck { background: linear-gradient(145deg, #FB7185, #8B5CF6); }
+.vs .tr-how-n { background: linear-gradient(145deg, #D6336C, #7C3AED); }
+.vs-sheet .tr-prep-head .tr-ico { color: #fff; background: linear-gradient(145deg, #FB7185, #8B5CF6); }
+.vs-sheet .tr-chip.on { border-color: var(--g1); }
+
+.vs-beta { display: inline-block; vertical-align: middle; margin-inline-start: 4px; padding: 1px 9px; border-radius: 999px; font-size: 11px; font-weight: 800; font-style: normal; letter-spacing: .02em; color: #fff; background: linear-gradient(135deg, #FFB067, #F0546B); }
+
+/* voices */
+.vs-av { flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-size: 13px; font-weight: 800; color: #fff; background: linear-gradient(145deg, hsl(var(--vh, 330) 78% 62%), hsl(calc(var(--vh, 330) + 40) 70% 42%)); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .4); }
+.vs-av.big { width: 48px; height: 48px; font-size: 17px; }
+.vs-av.plus { background: var(--tint-a); color: var(--g1); box-shadow: none; }
+.vs-av .ic, .vs-av.plus .ic { width: 18px; height: 18px; }
+.vs-mine { display: flex; flex-direction: column; gap: 10px; }
+.vs-vrow { display: flex; flex-wrap: wrap; gap: 8px; }
+.vs-vchip { display: inline-flex; align-items: center; gap: 8px; min-height: 46px; max-width: 100%; padding: 5px 14px 5px 6px; border-radius: 999px; color: var(--text); background: var(--surf-a); border: 1.5px solid var(--line); transition: border-color .15s, background .15s, transform .12s; }
+[dir="rtl"] .vs-vchip { padding: 5px 6px 5px 14px; }
+.vs-vchip:active { transform: scale(.96); }
+.vs-vchip b { font-size: 14px; font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 150px; }
+.vs-vchip.on { border-color: var(--g1); background: linear-gradient(135deg, var(--tint-a), var(--tint-b)); box-shadow: 0 0 0 3px color-mix(in srgb, var(--g1) 14%, transparent); }
+.vs-vchip.add { border-style: dashed; border-color: var(--line-strong); color: var(--mute); background: transparent; }
+.vs-vchip.add:hover { color: var(--text); }
+.vs-vlist { display: flex; flex-direction: column; gap: 8px; margin-bottom: 14px; }
+.vs-voice { display: flex; align-items: center; gap: 12px; padding: 12px; border-radius: 18px; background: var(--surf-a); border: 1px solid var(--line); cursor: pointer; }
+.vs-voice:active { background: var(--tint-a); }
+.vs-voice-tx { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 3px; }
+.vs-voice-tx b { font-size: 15.5px; font-weight: 800; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 100%; }
+.vs-voice-tx small { font-size: 12px; color: var(--mute); font-variant-numeric: tabular-nums; }
+.vs-voice-go { flex: none; display: grid; color: var(--mute); }
+.vs-voice-go .ic { width: 22px; height: 22px; }
+.vs-q { font-style: normal; padding: 1px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 700; }
+.vs-q.low { color: #b45309; background: rgba(245, 158, 11, .18); }
+.vs-q.ok { color: var(--text); background: var(--tint-b); }
+.vs-q.good { color: #047857; background: rgba(16, 185, 129, .18); }
+.vs-warn { color: #b45309 !important; }
+
+/* making a voice */
+.vs-tip { margin-top: 0; }
+.vs-srcrow { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; }
+.vs-src { padding: 10px; }
+.vs-src .tr-opt-ic { width: 36px; height: 36px; }
+.vs-src .tr-opt-tx b { font-size: 14px; }
+.vs-src .tr-opt-tx small { font-size: 12px; }
+.vs-files { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+.vs-file { display: flex; align-items: center; gap: 10px; padding: 8px 8px 8px 12px; border-radius: 14px; background: var(--surf-a); border: 1px solid var(--line); }
+[dir="rtl"] .vs-file { padding: 8px 12px 8px 8px; }
+.vs-file-ic { flex: none; display: grid; color: var(--g1); }
+.vs-file-ic .ic { width: 20px; height: 20px; }
+.vs-file-tx { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.vs-file-tx b { font-size: 14px; font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.vs-file-tx small { font-size: 12px; color: var(--mute); font-variant-numeric: tabular-nums; }
+.vs-consent { display: flex; align-items: flex-start; gap: 10px; margin-top: 12px; padding: 10px 12px; border-radius: 14px; font-size: 13.5px; line-height: 1.5; background: var(--tint-a); cursor: pointer; }
+.vs-consent input { flex: none; width: 20px; height: 20px; margin-top: 1px; accent-color: #D6336C; }
+.vs-err, .vs-fail { margin-top: 10px; padding: 10px 12px; border-radius: 14px; font-size: 14px; line-height: 1.6; color: #b91c1c; background: rgba(239, 68, 68, .12); }
+.vs-err[hidden] { display: none; }
+.vs-detail { margin-top: 6px; word-break: break-word; }
+.tr-rec-script { width: min(100%, 420px); max-height: 26vh; overflow-y: auto; margin-top: 14px; padding: 12px 14px; border-radius: 16px; font-size: 15px; line-height: 1.85; text-align: start; color: rgba(255, 255, 255, .92); background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .14); -webkit-overflow-scrolling: touch; }
+
+/* a job */
+.vs-text { width: 100%; min-height: 120px; padding: 12px 14px; border-radius: 16px; border: 1px solid var(--line-strong); background: color-mix(in srgb, var(--surf2) 70%, transparent); color: var(--text); font-size: 16px; line-height: 1.7; resize: vertical; outline: none; -webkit-appearance: none; appearance: none; }
+.vs-text:focus { border-color: var(--g1); box-shadow: 0 0 0 3px color-mix(in srgb, var(--g1) 22%, transparent); }
+.vs-text-box { display: flex; flex-direction: column; gap: 4px; }
+.vs-count { align-self: flex-end; font-size: 12px; color: var(--faint); font-variant-numeric: tabular-nums; }
+.vs-pick { display: flex; flex-direction: column; gap: 6px; }
+.vs-opts { display: flex; flex-direction: column; gap: 6px; }
+
+/* the result */
+.vs-done-head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+.vs-done-ic { flex: none; width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; color: #fff; background: linear-gradient(145deg, #34D399, #059669); }
+.vs-done-ic .ic { width: 22px; height: 22px; }
+.vs-done-head b { display: block; font-size: 16px; font-weight: 800; overflow-wrap: anywhere; }
+.vs-done-head small { display: block; margin-top: 2px; font-size: 12.5px; color: var(--mute); }
+.vs-player { display: block; width: 100%; margin: 4px 0 10px; border-radius: 16px; background: #000; }
+audio.vs-player { height: 48px; background: transparent; }
+video.vs-player { max-height: 34vh; }
+.vs-done-row { display: flex; gap: 8px; margin-top: 8px; }
+.vs-done-row .btn { flex: 1; }
+
+/* what to expect */
+.vs-expect .vs-ex { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px; }
+.vs-ex-ic { flex: none; width: 38px; height: 38px; border-radius: 13px; display: grid; place-items: center; color: var(--g1); background: var(--tint-a); }
+.vs-ex-ic .ic { width: 21px; height: 21px; }
+.vs-ex b { display: block; font-size: 14.5px; line-height: 1.4; }
+.vs-ex small { display: block; margin-top: 2px; font-size: 12.5px; line-height: 1.55; color: var(--mute); }
+.vs-card .tr-card-ic { background: linear-gradient(145deg, #FB7185, #8B5CF6); color: #fff; }

@@ -1,0 +1,38 @@
+{
+  "version": "0.9.5",
+  "build": 26,
+  "channel": "stable",
+  "repo": "stevenmedhat0123/ahos-library",
+  "server": "https://shy-king-cae3ahos-access.stephenmedhat12.workers.dev",
+  "whatsNew": {
+    "en": [
+      "New: Translation section. Type, paste or read text from a photo and translate it online (a large language model) or on the phone with no internet (language files download once). Tap any word to hear it. Keep the result in Convert to text.",
+      "New: translate from the Board (Insert → Translate an area) and from the PDF reader (mark a part with the cut tool → Translate it).",
+      "New: read aloud and word pronunciation, with the phone's own voices (no internet), a downloadable voice per language, or online. The PDF book can be read aloud page after page.",
+      "Better: speech to text is levelled, cut at pauses and never reads silence; Online reads three pieces at once; pick one or several languages and mixed speech (English inside Arabic and back) is understood; a Maximum accuracy size was added.",
+      "Better: text from photos is evened out, straightened and read up to three ways, keeping the best.",
+      "New: Trash. Everything you delete waits there (notes, boards, videos, photos, audio, PDFs, files) to restore or delete for good; it empties by itself after 7, 30 or 90 days if you want.",
+      "New: Alarm section: alarms, world clock, stopwatch, timer and study sessions. It rings while the app is open or still running in the background.",
+      "New: note colours (and a colour filter) and a lock with the same PIN as the hidden folders.",
+      "New: book tools on the PDF book: Flip, Zoom, Write and Turn (spin it round, lean it back), a lock for the view, and keeping your writing as a new PDF or in place of the original (the original goes to the Trash).",
+      "New: on-screen controller (Settings → Control), interface sounds in every menu, Voice Studio (beta), the owner can shorten a member's subscription, and files named only by a number can be given real names.",
+      "Fixed: the board's English ruling has four light lines and no margin mark; light theme checked on the new screens.",
+      "Server: paste the new worker.txt (version 8). It finds the AI under any name, can use two secrets instead, and has a Test the AI button for the owner."
+    ],
+    "ar": [
+      "جديد: قسم الترجمة. اكتب أو الصق أو اقرا نص من صورة وترجمه أونلاين (نموذج لغوي كبير) أو على الموبايل من غير إنترنت (ملفات اللغة بتتنزّل مرة). اضغط على أي كلمة تسمع نطقها. واحفظ النتيجة في «التحويل لنص».",
+      "جديد: ترجمة من السبورة (إدراج ← ترجمة منطقة) ومن قارئ الـPDF (حدّد جزء بأداة القص ← ترجمه).",
+      "جديد: قراءة بصوت عالي ونطق الكلمات، بأصوات الموبايل نفسه (من غير إنترنت)، أو صوت منزَّل لكل لغة، أو أونلاين. وكتاب الـPDF بيتقرا صفحة ورا صفحة.",
+      "أحسن: تفريغ الصوت بيتسوّى مستواه ويتقطّع على الوقفات ومابيقراش الصمت؛ وأونلاين بيقرا 3 قطع مع بعض؛ واختار لغة أو أكتر والكلام المخلوط (إنجليزي جوه عربي والعكس) بيتفهم؛ وزوّدنا حجم «الأقصى» للدقة.",
+      "أحسن: النص من الصور بيتسوّى إضاءته وبيتعدّل ميله وبيتقرا لحد 3 طرق ويتاخد الأفضل.",
+      "جديد: سلة المهملات. كل اللي بتمسحه بيستنّى فيها (نوتس، سبورات، فيديوهات، صور، صوتيات، PDF، ملفات) ترجّعه أو تمسحه نهائي؛ وبتفضى لوحدها بعد 7 أو 30 أو 90 يوم لو عايز.",
+      "جديد: قسم المنبّه: منبّه، ساعة عالمية، ستوب واتش، تايمر وجلسات مذاكرة. بيرن والتطبيق مفتوح أو شغّال في الخلفية.",
+      "جديد: ألوان للنوتس (وفلتر باللون) وقفل بنفس الرقم السري بتاع المجلدات المخفية.",
+      "جديد: أدوات الكتاب في الـPDF: تقليب وتقريب وكتابة ولفّ (دوّره وميّله لورا)، وقفل للتحريك، وحفظ كتابتك كـPDF جديد أو بدل الأصل (والأصل بيروح لسلة المهملات).",
+      "جديد: ذراع تحكم على الشاشة (الإعدادات ← التحكم)، أصوات في كل القوائم، Voice Studio (تجريبي)، والمالك يقصّر اشتراك عضو، والملفات اللي اسمها رقم بس تقدر تديها أسماء حقيقية.",
+      "إصلاح: تسطير السبورة الإنجليزي بقى 4 خطوط خفيفة من غير علامة هامش؛ واتراجع الوضع الفاتح على الشاشات الجديدة.",
+      "السيرفر: الصق ملف worker.txt الجديد (نسخة 8). بيلاقي الذكاء الاصطناعي بأي اسم، وينفع بسرّين بدل الربط، وفيه زرار «جرّب الذكاء الاصطناعي» للمالك."
+    ]
+  },
+  "web": true
+}

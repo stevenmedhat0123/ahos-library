@@ -1,0 +1,42 @@
+/* The Trash section (views/trash.js). Colours come from --c per tab / item; no decorative pseudo-elements. */
+.tb { display: grid; gap: 12px; padding: 4px 14px 28px; align-content: start; }
+.tb-head { display: grid; gap: 12px; padding: 14px; border-radius: 22px; background: linear-gradient(135deg, color-mix(in srgb, var(--g1) 16%, transparent), color-mix(in srgb, var(--g2) 12%, transparent)); border: 1.5px solid var(--line); }
+.tb-sum { display: flex; align-items: center; gap: 12px; }
+.tb-sum b { display: block; font-size: 17px; }
+.tb-sum small { opacity: .75; }
+.tb-bin { flex: none; width: 46px; height: 46px; border-radius: 16px; display: grid; place-items: center; color: #fff; background: linear-gradient(135deg, var(--g1), var(--g2)); }
+.tb-bin svg { width: 24px; height: 24px; }
+.tb-bin.big { width: 72px; height: 72px; border-radius: 24px; opacity: .85; }
+.tb-bin.big svg { width: 36px; height: 36px; }
+.tb-auto { display: grid; gap: 6px; }
+.tb-lab { font-size: 12.5px; font-weight: 700; opacity: .8; }
+.tb-auto small { opacity: .7; line-height: 1.5; }
+.tb-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.tb-chip { padding: 8px 14px; min-height: 38px; border-radius: 999px; background: var(--surf-a); border: 1.5px solid var(--line); color: var(--text); font-weight: 600; }
+.tb-chip.on { border-color: var(--g1); background: color-mix(in srgb, var(--g1) 22%, transparent); }
+.tb-tabs { display: flex; gap: 8px; overflow-x: auto; padding: 2px 0 6px; scrollbar-width: none; }
+.tb-tabs::-webkit-scrollbar { display: none; }
+.tb-tab { flex: none; display: inline-flex; align-items: center; gap: 7px; padding: 8px 13px 8px 9px; min-height: 42px; border-radius: 999px; background: var(--surf-a); border: 1.5px solid var(--line); color: var(--text); font-weight: 600; --c: var(--g1); }
+.tb-tab.on { border-color: var(--c); background: color-mix(in srgb, var(--c) 22%, transparent); }
+.tb-tab.none { opacity: .5; }
+.tb-tab em { font-style: normal; font-size: 12px; min-width: 22px; text-align: center; padding: 1px 6px; border-radius: 999px; background: color-mix(in srgb, var(--c) 30%, transparent); }
+.tb-dot { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: var(--c); color: #11131a; }
+.tb-dot svg { width: 15px; height: 15px; }
+.tb-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.tb-bar[hidden] { display: none; }
+.tb-grow { flex: 1; }
+.tb-empty { color: #f87171; }
+.tb-list { display: grid; gap: 8px; }
+.tb-row { display: flex; align-items: center; gap: 12px; width: 100%; padding: 10px 12px; min-height: 64px; border-radius: 18px; text-align: start; color: var(--text); background: var(--surf-a); border: 1.5px solid var(--line); --c: var(--g1); transition: border-color .15s, background .15s, transform .12s; }
+.tb-row:active { transform: scale(.985); }
+.tb-row.on { border-color: var(--c); background: color-mix(in srgb, var(--c) 16%, transparent); }
+.tb-ck { flex: none; width: 24px; height: 24px; border-radius: 8px; display: grid; place-items: center; border: 2px solid var(--line); color: transparent; }
+.tb-row.on .tb-ck { background: var(--c); border-color: var(--c); color: #11131a; }
+.tb-ck svg { width: 15px; height: 15px; }
+.tb-ic { flex: none; width: 42px; height: 42px; border-radius: 14px; display: grid; place-items: center; background: color-mix(in srgb, var(--c) 26%, transparent); color: var(--c); }
+.tb-ic svg { width: 22px; height: 22px; }
+.tb-nm { min-width: 0; display: grid; gap: 2px; }
+.tb-nm b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tb-nm small { opacity: .72; line-height: 1.4; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.tb-none { display: grid; justify-items: center; gap: 8px; padding: 40px 16px; text-align: center; }
+.tb-none small { opacity: .7; max-width: 30ch; line-height: 1.6; }
