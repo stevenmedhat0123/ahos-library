@@ -1,0 +1,26 @@
+{
+  "version": "0.9.6",
+  "build": 27,
+  "channel": "stable",
+  "repo": "stevenmedhat0123/ahos-library",
+  "server": "https://shy-king-cae3ahos-access.stephenmedhat12.workers.dev",
+  "whatsNew": {
+    "en": [
+      "New: Comments. Four kinds of message to the owner: nice things, what you wish the app had, a chat with the owner, and asking to subscribe. Each message shows a clock (not sent yet, it goes by itself when the internet is back), a white star (reached the server), two white stars (reached their phone) or two black stars (opened). You can switch off showing when you read.",
+      "New: ask to subscribe straight from the sign-in screen (Message the owner to subscribe), before you have a code.",
+      "New: the owner's Comments page lists every conversation by kind with unread counts; reply, and block a kind of conversation for a member.",
+      "New: Devices. Your account shows the phones signed in to it by name. One phone at a time by default: signing in on another phone signs the first out. The owner can allow up to 10 phones per member, see them, and sign any of them out.",
+      "Safer: every server answer carries security headers, messages are limited to 20 per ten minutes, text is shown as text (never run), and the app has a content-security policy. A test now calls every server route as an ordinary member and checks that nothing about other members comes back.",
+      "Server: paste the new worker.txt (version 9). No new bindings. The database adds its new tables by itself the first time it is used."
+    ],
+    "ar": [
+      "جديد: التعليقات. أربع أنواع رسائل للمالك: حاجات حلوة، اللي نفسك يتضاف، دردشة مع المالك، وطلب الاشتراك. كل رسالة عليها ساعة (لسه ماتبعتتش وهتتبعت لوحدها لما النت يرجع)، نجمة بيضا (وصلت للسيرفر)، نجمتين بيض (وصلت لموبايله) أو نجمتين سودا (اتفتحت). وتقدر تقفل إظهار إنك قريت.",
+      "جديد: اطلب الاشتراك من شاشة الدخول نفسها (راسل المالك للاشتراك) قبل ما يبقى معاك كود.",
+      "جديد: صفحة تعليقات المالك فيها كل المحادثات حسب النوع وعدد غير المقروء؛ رد، واحظر نوع محادثة لعضو.",
+      "جديد: الأجهزة. حسابك بيعرض الموبايلات الداخلة بيه بأسمائها. موبايل واحد في الوقت أصلًا: لو دخلت من موبايل تاني الأول يخرج. والمالك يقدر يسمح بلحد 10 موبايلات للعضو ويشوفهم ويخرّج أي واحد.",
+      "أأمن: كل رد من السيرفر عليه ترويسات أمان، والرسائل محدودة بـ20 كل عشر دقايق، والنص بيتعرض كنص (مابيتنفّذش أبدًا)، وفي التطبيق سياسة محتوى. وفيه اختبار بينده كل مسار في السيرفر كعضو عادي ويتأكد إن مفيش حاجة عن أعضاء تانيين بترجع.",
+      "السيرفر: الصق ملف worker.txt الجديد (نسخة 9). من غير ربط جديد. وقاعدة البيانات بتضيف جداولها الجديدة لوحدها أول استخدام."
+    ]
+  },
+  "web": true
+}
